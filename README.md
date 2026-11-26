@@ -2,7 +2,7 @@
 
 Aplicación web de gestión de tareas tipo Kanban. Esta versión evoluciona la práctica base (AC6) integrando funcionalidades profesionales de alertas , edicion, fechalimite y guia usaurio.
 
-🔗 **Enlace del Kanban Pro** https://armanali143.pythonanywhere.com/
+🔗 **Enlace del Kanban Pro** https://armanalidaw.github.io/Exercici_M0612_U1_PF/
 
 ---
 
@@ -17,12 +17,12 @@ Esta funcionalidad usa la libreria **SortableJS**, permitiendo el usuario cambia
 ### 🛠️ Funcionalidad 3: Notificacion y Confirmacion de Tareas
 Esta funcionalidad usa la libreria **SweetAlert2**, se usa para notificar el usuario cuando una tarea esta creada , eliminada, modificada o si la fecha de limite esta vencido. Ademas al eliminar un tarea pide confirmacion para evitar eliminacion por accidente.Y cuando una tarea cambia su estado a completado sale un pantalla de felicidades.
 
-### 🧑‍🏫 Funcionalidad 4: Tutorial Interactivo de Ayuda
+### 🛠️ Funcionalidad 4: Tutorial Interactivo de Ayuda
 Esta funcionalidad usa la libreria **Driver.js**, se ha usado para implementar una guia (tour) de la aplicacion para entender la funcionalidades de la aplicacion.
 Este tour contiene 6 pasos, explicando cada apartado de la aplicacion y se habilita con el boton de `❓ Ajuda` en la cabercera.
 
 #### 1. ¿Por qué he elegido?
-Estas Funcionlidades son estandard de una **Aplicacion Kanban**. He cogido porque se usa para facilitar a los usuarios dando una experiencia muy fluida y interactiva. Ademas las fecha limites son importentes para tener cuenta de los fechas limites.
+Estas Funcionlidades son estandard de una **Aplicacion Kanban**. He cogido porque se usa para facilitar a los usuarios dando una experiencia muy fluida y interactiva. Ademas las fecha limites son importentes para tener cuenta sobre el limite de plazo.
 
 #### 2. ¿Qué funciones y objetos se utilizan?
 Se usaron 4 librerias:
